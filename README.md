@@ -4,7 +4,7 @@ Currently leading data management & AI analysis in **WP3** of **PANCAID** (Horiz
 
 ### What I work on
 
-Machine & Deep Learning · Python · R · Software Development · Containerization · Multiomics integration
+Machine & Deep Learning · Python · R · Software Development · Containerization · Multiomics Integration
 
 
 ### Featured
